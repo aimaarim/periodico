@@ -1,9 +1,42 @@
 [
 {
+"id": "5bb84ed341b54e9e",
+"titulo": "Explosions reported in Iranian cities after Trump meets with security aides",
+"texto": "Extent of explosions in Tehran and Mashhad not immediately clear Iranian state media reported explosions in Tehran and the city of Mashhad on Friday. The extent of the explosions were not immediately clear. Continue reading...",
+"url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+"medio": "The Guardian (inglés)",
+"ambito": "internacional",
+"seccion": "Mundo",
+"fecha": "2027-01-01T23:58+01:00",
+"urgente": false
+},
+{
+"id": "1901c2b0aa43b24e",
+"titulo": "UK migrant crossings fall to lowest level in six years in 2026",
+"texto": "About 25,600 people crossed in small boats, 38 percent fewer than in 2025, as smugglers use larger boats and new routes.",
+"url": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss",
+"medio": "Al Jazeera (inglés)",
+"ambito": "internacional",
+"seccion": "Geopolítica",
+"fecha": "2027-01-01T23:52+01:00",
+"urgente": false
+},
+{
 "id": "c6de933fb60d666c",
 "titulo": "Medios de Irán reportan tres explosiones en la ciudad de Mashhad",
 "texto": "",
 "url": "https://www.dw.com/es/medios-de-irán-reportan-tres-explosiones-en-la-ciudad-de-mashhad/a-80333194?maca=spa-rss-sp-all-1122-xml-mrss",
+"medio": "DW",
+"ambito": "internacional",
+"seccion": "Geopolítica",
+"fecha": "2027-01-01T23:35+01:00",
+"urgente": false
+},
+{
+"id": "9491e77d23646a94",
+"titulo": "Medios reportan múltiples explosiones en tres ciudades de Irán",
+"texto": "Según el medio digital estadounidense Axios, las fuerzas armadas de Estados Unidos e Israel lanzaron los ataques contra objetivos en Irán.",
+"url": "https://www.dw.com/es/medios-reportan-múltiples-explosiones-en-tres-ciudades-de-irán/a-80333194?maca=spa-rss-sp-all-1122-xml-mrss",
 "medio": "DW",
 "ambito": "internacional",
 "seccion": "Geopolítica",
@@ -2359,6 +2392,17 @@
 "texto": "",
 "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOS3pIcXczYmJsS0lsbWhlQU5Jb3JNTjdobnBsRVIzRHRHZFVQMmJoSnJVUWFhMUFBVDVKWGNJNmZKckhpMWV4YlkyZWxFN0tWNlBJUC1YeUMwOXdMdHg0c094cEVSSWJLbmZXVmNBN0x2UHRjVUpVdjNHUEQ1dTh2Z0tYZ2pjeERhalU0V3huRQ?oc=5",
 "medio": "vivirEdiciones",
+"ambito": "nacional",
+"seccion": "Autonomías",
+"fecha": "2027-01-01T11:00+01:00",
+"urgente": false
+},
+{
+"id": "2762cb9225b17526",
+"titulo": "La Junta de Castilla y León inicia el año con 348 actividades culturales programadas en su red de centros - La Razón",
+"texto": "",
+"url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOclZxb1BTbXc2b0xIdjRsSWdIalFmZjROeUhLS0YzM2x0R2dMYXo3ZFBnaUcyU1o3cE8zaEJ6TE1WcHR1RDZVcWk3LWpaQmZYa2dZNEJ0Ul9uT2F1U1RwckxUNkRMaFZUazRSU3VZYzFkenRRNV85ZEFpLUc1WkU2aUh1eUtzbTUza1AxekpOLWxEMmtQbjVDZXd6dmdRVVVaZUktb0t1TVMxU2J1dVNjWWhTWTBNbTU0VFl6bWRlbUhGSk1ITXREOUVodWtkRzVrMldOQ041a0ZFOTZXdm5ienlaY2tVZTlFVHNoNFBPUdIBgwJBVV95cUxNcTJLaDhqcFhKN242TXBGYVFhSjFaUmVtdnFBWUlScUx6QkNaWGc2a0JGTGU4RkFnM3B0dm9vZlMwZ05Udk5MOUFsc2FQelp0SURPeHhvVGF6VFJYQlpXRzFSSjVUdU1FNnMzUklOM1BOaGNmdVFyN0ZPamVyeDBvczdKbG5BSWRIN3hteTJXSzhweUdRZ2JUNWdEc244bzg4TFF2MDZXV24tdFlMX0g0VzdqMUZhdmozNEZ6Rkd0VURsOE04UC1hM043REN2OUNCSDdvS2NIQmpTa2RER2xoSkRLY2tnS09ENDR4VlZDd0ZzUGxxaU9XZ1hCYm1NekpUbW9z?oc=5",
+"medio": "La Razón",
 "ambito": "nacional",
 "seccion": "Autonomías",
 "fecha": "2027-01-01T11:00+01:00",
