@@ -1,5 +1,82 @@
 [
 {
+"id": "38714d171e8c16d6",
+"titulo": "Al menos 29 presuntos paramilitares mueren en un bombardeo del Gobierno colombiano",
+"texto": "Abelardo de la Espriella asegura que la ofensiva apunta a “objetivos narcoterroristas de alto valor estratégico”",
+"url": "https://www.lavanguardia.com/internacional/20270101/11720619/29-presuntos-paramilitares-mueren-bombardeo-gobierno-colombiano.html",
+"medio": "La Vanguardia",
+"ambito": "internacional",
+"seccion": "Mundo",
+"fecha": "2027-01-01T20:03+01:00",
+"urgente": false
+},
+{
+"id": "418d4b8c48a410b9",
+"titulo": "Un nuevo naufragio en el Mediterráneo deja al menos 25 migrantes desaparecidos",
+"texto": "La ONG Sea-Watch critica la decisión de Italia de enviar a los supervivientes a un puerto situado a más de 1.100 kilómetros del lugar del rescate",
+"url": "https://elpais.com/internacional/2027-01-01/un-nuevo-naufragio-en-el-mediterraneo-deja-al-menos-25-migrantes-desaparecidos.html",
+"medio": "El País",
+"ambito": "internacional",
+"seccion": "Mundo",
+"fecha": "2027-01-01T19:51+01:00",
+"urgente": false
+},
+{
+"id": "4999ee549a86d2d5",
+"titulo": "Ucrania entra en 2027 más fuerte e innovadora en el frente pero depende del apoyo europeo",
+"texto": "El uso masivo de drones y la mejora del mando militar han ayudado a las fuerzas ucranianas a ralentizar el avance ruso a un nivel cinco veces inferior al de 2025 Leer",
+"url": "https://www.elmundo.es/internacional/2027/01/01/6b37f55c21efa0a6408b457c.html",
+"medio": "El Mundo",
+"ambito": "internacional",
+"seccion": "Mundo",
+"fecha": "2027-01-01T19:50+01:00",
+"urgente": false
+},
+{
+"id": "4a9c09f14d7fad31",
+"titulo": "Colombia: bombardeo contra grupo paramilitar deja unos 29 muertos, según De la Espriella",
+"texto": "",
+"url": "https://www.france24.com/es/am%C3%A9rica-latina/20270101-colombia-bombardeo-contra-grupo-paramilitar-deja-unos-29-muertos-seg%C3%BAn-de-la-espriella",
+"medio": "France 24",
+"ambito": "internacional",
+"seccion": "Geopolítica",
+"fecha": "2027-01-01T19:43+01:00",
+"urgente": false
+},
+{
+"id": "88b3a8ee7786f5d3",
+"titulo": "Three people injured as truck explodes on Manhattan street",
+"texto": "Vehicle extensively damaged in East Village but authorities say there does not appear to be any criminality At least three people were rushed to the hospital after a box truck exploded on a street in the East Village neighborhood of Manhattan in New York city. The New York police department confirmed that police responded to a 911 call regarding an explosion that took place at approximately 11.31am EST outside 219 East 10th Street, between First and Second Avenues. Continue reading...",
+"url": "https://www.theguardian.com/us-news/2027/jan/01/new-york-explosion-truck-street",
+"medio": "The Guardian (inglés)",
+"ambito": "internacional",
+"seccion": "Mundo",
+"fecha": "2027-01-01T19:40+01:00",
+"urgente": false
+},
+{
+"id": "25677d7d2af22bc1",
+"titulo": "What might happen if the global cost of living crisis continues?",
+"texto": "Governments grapple with domestic impact of international crises.",
+"url": "https://www.aljazeera.com/video/inside-story/2027/1/1/what-might-happen-if-the-global-cost-of-living-crisis-continues?traffic_source=rss",
+"medio": "Al Jazeera (inglés)",
+"ambito": "internacional",
+"seccion": "Geopolítica",
+"fecha": "2027-01-01T19:37+01:00",
+"urgente": false
+},
+{
+"id": "8f787eea52d62e0c",
+"titulo": "Ataques israelíes dejan al menos 18 muertos en Gaza en el primer día de 2027",
+"texto": "Los palestinos de Gaza vivieron un sombrío inicio de 2027, marcado por nuevos ataques de Israel, que se repiten a diario pese al cese al fuego que rige desde octubre de 2025. Según la Defensa Civil gazatí y fuentes sanitarias de La Franja, al menos 18 personas, entre ellas dos menores de edad, murieron por diversos ataques israelíes durante las primeras horas de 2027, siendo la jornada más mortífera desde que asumió el nuevo Gobierno de Israel el 10 de diciembre pasado.",
+"url": "https://www.france24.com/es/video/20270101-ataques-israel%C3%ADes-dejan-al-menos-18-muertos-en-gaza-en-el-primer-d%C3%ADa-de-2027",
+"medio": "France 24",
+"ambito": "internacional",
+"seccion": "Geopolítica",
+"fecha": "2027-01-01T19:31+01:00",
+"urgente": false
+},
+{
 "id": "0b4ead8596a50eb0",
 "titulo": "El gobierno del alcalde Collboni inaugurará dos veces la nueva Rambla de Barcelona - La Vanguardia",
 "texto": "",
@@ -30,6 +107,28 @@
 "ambito": "internacional",
 "seccion": "Geopolítica",
 "fecha": "2027-01-01T19:19+01:00",
+"urgente": false
+},
+{
+"id": "85e3859ab4d1c55f",
+"titulo": "Cuba says drones targeted in US strikes were for 'defensive' use",
+"texto": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+"url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+"medio": "BBC (inglés)",
+"ambito": "internacional",
+"seccion": "Mundo",
+"fecha": "2027-01-01T19:18+01:00",
+"urgente": false
+},
+{
+"id": "e0ad0a54b3df9188",
+"titulo": "Cuba dice que los drones en la instalación militar bombardeada eran estrictamente para la defensa",
+"texto": "Trump declaró que los ataques tenían como objetivo eliminar el “programa de drones y misiles ofensivos”",
+"url": "https://www.lavanguardia.com/internacional/20270101/11720610/cuba-dice-drones-instalacion-militar-bombardeada-estrictamente-defensa.html",
+"medio": "La Vanguardia",
+"ambito": "internacional",
+"seccion": "Mundo",
+"fecha": "2027-01-01T19:13+01:00",
 "urgente": false
 },
 {
@@ -261,6 +360,17 @@
 "ambito": "nacional",
 "seccion": "Ayuntamientos",
 "fecha": "2027-01-01T18:20+01:00",
+"urgente": false
+},
+{
+"id": "707866bd52277998",
+"titulo": "Inside Havana shipyard targeted by US strikes",
+"texto": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+"url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+"medio": "BBC (inglés)",
+"ambito": "internacional",
+"seccion": "Mundo",
+"fecha": "2027-01-01T18:12+01:00",
 "urgente": false
 },
 {
@@ -1030,6 +1140,17 @@
 "medio": "Al Jazeera (inglés)",
 "ambito": "internacional",
 "seccion": "Geopolítica",
+"fecha": "2027-01-01T13:52+01:00",
+"urgente": false
+},
+{
+"id": "5ee41ada48841ee2",
+"titulo": "Compra de vivienda protegida: Visocan licita 7,9 millones - Canarias en Pleno",
+"texto": "",
+"url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBIeWtQRktQbmphSHQ1NVZ0aWFUSTFidkMwSFZkQkc1RzlTMGJ3dnNTMzBWMVZqemJfcWtUX3hucVRoa183OENud2xnUXBJMURvUUwyRkJHVDV1cmxTa1Z2TTMwa2JmbVNtTEJtM2U1VXFCZC1H?oc=5",
+"medio": "Canarias en Pleno",
+"ambito": "nacional",
+"seccion": "Ayuntamientos",
 "fecha": "2027-01-01T13:52+01:00",
 "urgente": false
 },
