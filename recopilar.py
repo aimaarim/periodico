@@ -10,6 +10,28 @@ DATOS = BASE / "datos"
 MADRID = ZoneInfo("Europe/Madrid")
 URGENTE = re.compile(r"última hora|urgente|dimit|moción de censura|elecciones anticipadas|estado de alarma|atentado|terremoto|invasión|declara la guerra|golpe de estado", re.I)
 
+# Filtro de temas: solo política, geopolítica, economía y sociedad.
+DESCARTAR_URL = re.compile(r"/(deportes?|sport|sports|futbol|cultura|culture|gente|people|famosos|loc|television|tv|corazon|estilo|moda|lifestyle|gastronomia|viajes|motor|tecnologia|ciencia|loteria|horoscopo|ocio|cine|musica)/", re.I)
+DESCARTAR = re.compile(r"\b(fútbol|futbol|football|liga|champions|real madrid|barça|atlético|tenis|baloncesto|fórmula 1|motogp|mundial de|olímpic|lotería|sorteo|horóscopo|receta|famos[oa]s?|celebrit|influencer|reality|eurovisión|netflix|película|concierto|festival|cabalgata|campanadas|belén viviente)", re.I)
+TEMAS = re.compile(r"\b("
+    # política
+    r"gobiern|govern|presidente|president|primer ministro|prime minister|ministr|minister|parlament|parliament|congreso|congress|senado|senate|diputad|diputación|alcald|ayuntamiento|pleno|concejal|consell|cabildo|mancomunidad|xunta|generalitat|junta de|consejer|elecci|election|electoral|votaci|vote|partido|psoe|\bpp\b|vox\b|sumar\b|podemos\b|junts|erc\b|pnv|bildu|investidura|coalici|oposici|decreto|ley\b|leyes\b|reforma|tribunal|supremo|constitucional|juez|fiscal|court|corrupci|"
+    # geopolítica
+    r"guerra|war\b|conflict|militar|military|ejército|army|otan|nato\b|onu\b|united nations|consejo de seguridad|ue\b|unión europea|european union|eu\b|diplom|embajad|sancion|sanction|aranceles|tariff|frontera|border|ataque|attack|strike|bombard|misil|missile|dron|drone|alto el fuego|ceasefire|acuerdo|tratado|treaty|cumbre|summit|ucrania|ukraine|rusia|russia|china|taiw|gaza|israel|palestin|irán|iran\b|eeuu|ee\. ?uu|estados unidos|trump|putin|cuba|venezuela|marruecos|"
+    # economía
+    r"econom|inflaci|inflation|ipc\b|pib\b|gdp|empleo|paro\b|desemple|salario|smi\b|pensi[oó]n|pensiones|impuest|tax|presupuest|budget|deuda|debt|déficit|banco central|bce\b|tipos de interés|bolsa|mercados|markets|petróleo|oil\b|energ|exportaci|importaci|autónomos|hacienda|"
+    # sociedad
+    r"vivienda|alquiler|housing|sanidad|hospital|educaci|universidad|migra|refugiad|refugee|huelga|sindicat|manifestaci|protest|pobreza|desigualdad|derechos|rights|violencia machista|violencia de género|igualdad|dependencia|natalidad|demograf|clima|climate|incendio|inundaci|terremoto|earthquake|dana\b|atentado"
+    r")", re.I)
+
+def relevante(n):
+    texto = n["titulo"] + " " + n.get("texto", "")
+    if DESCARTAR_URL.search(n["url"]) or DESCARTAR.search(n["titulo"]):
+        return False
+    if n["medio"] == "BOE":
+        return bool(re.match(r"(Ley|Real Decreto)", n["titulo"]))
+    return bool(TEMAS.search(texto))
+
 def limpiar(texto, maximo):
     t = re.sub(r"<[^>]+>", " ", html.unescape(texto or ""))
     t = " ".join(html.unescape(t).split())
@@ -74,7 +96,7 @@ def main():
             fallos.append(f'{f["medio"]} ({f["seccion"]})')
             print("FALLO", f["url"], err)
             continue
-        for n in lista:
+        for n in filter(relevante, lista):
             dia = n["fecha"][:10]
             if dia not in dias:
                 dias[dia] = {x["id"]: x for x in leer_json(DATOS / f"{dia}.json", [])}
@@ -83,6 +105,11 @@ def main():
                 nuevas.append(n)
     for dia, items in dias.items():
         guardar(DATOS / f"{dia}.json", sorted(items.values(), key=lambda x: x["fecha"], reverse=True))
+    for ruta in DATOS.glob("20*.json"):  # limpia también lo ya guardado
+        antes = leer_json(ruta, [])
+        despues = [n for n in antes if relevante(n)]
+        if len(despues) != len(antes):
+            guardar(ruta, despues)
     guardar(DATOS / "indice.json", {
         "dias": sorted((p.stem for p in DATOS.glob("20*.json")), reverse=True),
         "actualizado": ahora.astimezone(MADRID).isoformat(timespec="minutes"),
