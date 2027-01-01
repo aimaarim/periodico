@@ -1,0 +1,24 @@
+[
+ {"medio":"El País","ambito":"nacional","seccion":"Política","url":"https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/espana/portada"},
+ {"medio":"El Mundo","ambito":"nacional","seccion":"Política","url":"https://e00-elmundo.uecdn.es/elmundo/rss/espana.xml"},
+ {"medio":"ABC","ambito":"nacional","seccion":"Política","url":"https://www.abc.es/rss/feeds/abc_EspanaEspana.xml"},
+ {"medio":"La Vanguardia","ambito":"nacional","seccion":"Política","url":"https://www.lavanguardia.com/rss/politica.xml"},
+ {"medio":"elDiario.es","ambito":"nacional","seccion":"Política","url":"https://www.eldiario.es/rss/politica/"},
+ {"medio":"El País","ambito":"nacional","seccion":"Sociedad","url":"https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/sociedad/portada"},
+ {"medio":"La Vanguardia","ambito":"nacional","seccion":"Economía","url":"https://www.lavanguardia.com/rss/economia.xml"},
+ {"medio":"BOE","ambito":"nacional","seccion":"Boletín oficial","url":"https://www.boe.es/rss/boe.php"},
+
+ {"medio":"Google Noticias","ambito":"nacional","seccion":"Ayuntamientos","url":"https://news.google.com/rss/search?q=ayuntamiento+pleno+OR+alcalde+when:1d&hl=es&gl=ES&ceid=ES:es"},
+ {"medio":"Google Noticias","ambito":"nacional","seccion":"Diputaciones y organismos","url":"https://news.google.com/rss/search?q=diputaci%C3%B3n+OR+mancomunidad+OR+cabildo+OR+%22consell+insular%22+when:1d&hl=es&gl=ES&ceid=ES:es"},
+ {"medio":"Google Noticias","ambito":"nacional","seccion":"Autonomías","url":"https://news.google.com/rss/search?q=%22parlamento+auton%C3%B3mico%22+OR+xunta+OR+generalitat+OR+%22junta+de%22+consejer%C3%ADa+when:1d&hl=es&gl=ES&ceid=ES:es"},
+
+ {"medio":"El País","ambito":"internacional","seccion":"Mundo","url":"https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/portada"},
+ {"medio":"El Mundo","ambito":"internacional","seccion":"Mundo","url":"https://e00-elmundo.uecdn.es/elmundo/rss/internacional.xml"},
+ {"medio":"La Vanguardia","ambito":"internacional","seccion":"Mundo","url":"https://www.lavanguardia.com/rss/internacional.xml"},
+ {"medio":"BBC Mundo","ambito":"internacional","seccion":"Mundo","url":"https://feeds.bbci.co.uk/mundo/rss.xml"},
+ {"medio":"France 24","ambito":"internacional","seccion":"Geopolítica","url":"https://www.france24.com/es/rss"},
+ {"medio":"DW","ambito":"internacional","seccion":"Geopolítica","url":"https://rss.dw.com/xml/rss-sp-all"},
+ {"medio":"BBC (inglés)","ambito":"internacional","seccion":"Mundo","url":"https://feeds.bbci.co.uk/news/world/rss.xml"},
+ {"medio":"The Guardian (inglés)","ambito":"internacional","seccion":"Mundo","url":"https://www.theguardian.com/world/rss"},
+ {"medio":"Al Jazeera (inglés)","ambito":"internacional","seccion":"Geopolítica","url":"https://www.aljazeera.com/xml/rss/all.xml"}
+]

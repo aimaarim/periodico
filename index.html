@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>La Crónica Diaria</title>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header>
+  <p id="estado">Cargando…</p>
+  <h1>La Crónica Diaria</h1>
+  <nav id="ambitos">
+    <button data-a="" class="activo">Portada</button>
+    <button data-a="nacional">España</button>
+    <button data-a="internacional">Internacional</button>
+  </nav>
+  <div class="filtros">
+    <label>Fecha <input type="date" id="fecha"></label>
+    <select id="seccion" aria-label="Sección"><option value="">Todas las secciones</option></select>
+    <input type="search" id="buscar" placeholder="Buscar en este día" aria-label="Buscar">
+    <button id="avisos">Activar avisos</button>
+  </div>
+</header>
+<button id="nuevas" hidden></button>
+<main id="noticias"></main>
+<button id="mas" hidden>Ver más noticias</button>
+<footer><p>Titulares y resúmenes de cada medio, con enlace al artículo original.</p><p id="fallos"></p></footer>
+<script src="app.js"></script>
+</body>
+</html>
