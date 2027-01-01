@@ -1,0 +1,38 @@
+name: Actualizar noticias
+on:
+  schedule:
+    - cron: "7,22,37,52 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: noticias
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install feedparser==6.0.11
+      - run: python recopilar.py
+        env:
+          NTFY_TEMA: ${{ secrets.NTFY_TEMA }}
+      - name: Guardar el archivo
+        run: |
+          git config user.name "recopilador"
+          git config user.email "actions@users.noreply.github.com"
+          git add datos
+          git diff --cached --quiet || git commit -m "Noticias"
+          git push
+      - name: Preparar la web
+        run: mkdir _web && cp -r index.html estilo.css app.js sw.js datos _web/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _web
+      - uses: actions/deploy-pages@v4
