@@ -1,5 +1,60 @@
 [
 {
+"id": "3024a058be5a1868",
+"titulo": "Albacete llora a Raúl Cimas, el humorista que siempre presumió de su espíritu manchego",
+"texto": "El repentino fallecimiento del humorista Raúl Cimas ha dejado un profundo pesar en Albacete, la ciudad de la que siempre presumió y cuyo nombre llevó por bandera. El alcalde, Manuel Serrano, ha trasladado este sábado, en nombre de todos los albaceteños, su más sentido pésame a los familiares y amigos del artista, que fue el encargado de pronunciar el pregón de la última Feria. Serrano ha destacado el profundo orgullo que el humorista sentía por su tierra y ha reivindicado su contribución a la proyección de Albacete. «Siempre presumió de sus raíces y ejerció como uno de los mejores embajadores…",
+"url": "https://www.abc.es/espana/castilla-la-mancha/albacete-llora-raul-cimas-humorista-siempre-presumio-20270102193158-nt.html",
+"medio": "ABC",
+"ambito": "nacional",
+"seccion": "Política",
+"fecha": "2027-01-02T19:31+01:00",
+"urgente": false
+},
+{
+"id": "2ef4572e8d5dbc88",
+"titulo": "Fallece José Francisco Romero, alcalde de Paterna entre 1995 y 1997",
+"texto": "José Francisco Romero Valls, alcalde de Paterna entre junio de 1995 y enero de 1997, ha fallecido , según ha informado en redes el actual primer edil de la ciudad, Juan Antonio Sagredo. «Todo nuestro cariño» a su «familia y seres queridos», ha difundido. «Tristemente, hoy hemos despedido, en una emotiva misa junto a sus seres queridos, a José Francisco Romero Valls», ha sido su mensaje. De acuerdo con la familia, se han decretado los días 7 y 8 de enero como jornadas de luto oficial y se guardará un minuto de silencio en el primer Pleno que se celebre este año. Y ha agregado: «Gracias, Pepe,…",
+"url": "https://www.abc.es/espana/comunidad-valenciana/fallece-jose-francisco-romero-alcalde-paterna-1995-20270102191028-nt.html",
+"medio": "ABC",
+"ambito": "nacional",
+"seccion": "Política",
+"fecha": "2027-01-02T19:10+01:00",
+"urgente": false
+},
+{
+"id": "0c1d49ec5edd0b8b",
+"titulo": "Albacete cierra parques, jardines y el cementerio por fuertes vientos",
+"texto": "El Ayuntamiento de Albacete ha decretado este sábado el cierre preventivo de los parques y jardines de la ciudad y del cementerio municipal ante el aviso amarillo por fuertes vientos emitido por la Agencia Estatal de Meteorología (Aemet). El Consistorio ha activado el Plan Territorial de Emergencias Municipal (Platemun) en fase de alerta y ha adoptado distintas medidas de seguridad que afectan también a algunas de las actividades programadas con motivo de las fiestas navideñas. La Aemet prevé rachas máximas de viento de componente oeste de hasta 80 kilómetros por hora en las sierras de…",
+"url": "https://www.abc.es/espana/castilla-la-mancha/albacete-cierra-parques-jardines-cementerio-aviso-fuertes-20270102190508-nt.html",
+"medio": "ABC",
+"ambito": "nacional",
+"seccion": "Política",
+"fecha": "2027-01-02T19:05+01:00",
+"urgente": false
+},
+{
+"id": "754213f7cb29eaf0",
+"titulo": "Mojtaba Jameneí, el hijo del líder supremo iraní que la guerra situó en el poder y en la diana",
+"texto": "Herido y oculto desde la ofensiva de febrero, el dirigente encarnó un liderazgo de fuerte carga simbólica, respaldado por sus vínculos con la poderosa Guardia Revolucionaria",
+"url": "https://elpais.com/internacional/2027-01-02/mojtaba-jamenei-el-hijo-del-lider-supremo-irani-que-la-guerra-situo-en-el-poder-y-en-la-diana.html",
+"medio": "El País",
+"ambito": "internacional",
+"seccion": "Mundo",
+"fecha": "2027-01-02T19:05+01:00",
+"urgente": false
+},
+{
+"id": "ea668d633567412a",
+"titulo": "Mojtaba Khamenei: Iran’s supreme leader Trump claims ‘killed’ by US, Israel",
+"texto": "Iran has yet to confirm the death of Iran's supreme leader after US President Donald Trump said he was killed in strike.",
+"url": "https://www.aljazeera.com/news/2027/1/2/mojtaba-khamenei-irans-supreme-leader-trump-claims-killed-by-us-israel?traffic_source=rss",
+"medio": "Al Jazeera (inglés)",
+"ambito": "internacional",
+"seccion": "Geopolítica",
+"fecha": "2027-01-02T19:05+01:00",
+"urgente": false
+},
+{
 "id": "2580b1040666fcb2",
 "titulo": "'Perpetuum mobile'",
 "texto": "Con el trigo barato y el pan caro comienza un nuevo año electoral, 'perpetuum mobile' de la política en clave de pacto. La unión estatal PP/Vox aún no sabemos si será un desposorio, una pareja de hecho o una mera relación de vecindad, pero el vínculo se someterá en mayo a una nueva prueba de esfuerzo: municipales y autonómicas. Ningún verano sin su otoño, ningún año sin sufragio, filtros y devaneos, desaires y desdenes. Las elecciones: placebo, industria, espectáculo. En una encrucijada económica en la que las empresas temen la desaceleración, los ciudadanos esperan las cuentas del monje…",
@@ -7,6 +62,17 @@
 "medio": "ABC",
 "ambito": "nacional",
 "seccion": "Política",
+"fecha": "2027-01-02T19:01+01:00",
+"urgente": false
+},
+{
+"id": "dc72de6bc139a681",
+"titulo": "La Diputación de Granada garantiza alojamiento a 50 vecinos de Lújar afectados por fuego - Infobae",
+"texto": "",
+"url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVHVmVGJpb3NqSjBTeDQwT3hWckNJMVU2M3kya0dfejRCbm5VYmE1VWY4S1BRWjB4YWF2ZTF5ZS1CUldIeklnRHdYX3NGeG9XeF9yZlAtRktFMXpKRlg5aEhsTXAtajREWkZLUTZjN0FVc3k5QUlDajh1NGZUekFrbE91b1Y0SUEzeHJjN3pGWGhnRmFZRVlFQXJsSTExY0VpUGNWTDRUNi10R3FfQ3B5WVh6eDVNYWNNaWZydWVqdUUxcDkwODhLR0JlTDZsNkF4bU9sOFVEVdIB8gFBVV95cUxPWHFMeHJTb2s5MVRIYjVrcVdkdngwSjZES0plelBOQnJNQjhhRVhWaFlCTS1ZcmpaRm5IWVgxZE14cDI2dUdDa0JMVjZody14dVd4TnpoR1I4ZDdBWWc2bUJtTG5OQXgtM2J4ODlOUWRua1hOb25laFJ2ZEUxcnpHZHBleXNvQkhOa1RCa2o5NWtzZ0Y2NTVkVXZaSDhqR0VTV1V2NFRncEl1RG04SGo5cVVCZkw5TlZwbDlQNmVuWkpuQkhYNlM2d3VwdkdKUm9OTUFNQzFQams0Q1AzZ3FXMEJUTzZVdkxmbThkRXI0VjNXZw?oc=5",
+"medio": "Infobae",
+"ambito": "nacional",
+"seccion": "Diputaciones y organismos",
 "fecha": "2027-01-02T19:01+01:00",
 "urgente": false
 },
@@ -30,6 +96,28 @@
 "ambito": "internacional",
 "seccion": "Mundo",
 "fecha": "2027-01-02T18:55+01:00",
+"urgente": false
+},
+{
+"id": "e781401d2347e6e0",
+"titulo": "Trump claims Iran’s Supreme Leader Mojtaba Khamenei killed in strikes",
+"texto": "Iran has not confirmed the death.",
+"url": "https://www.aljazeera.com/news/2027/1/2/trump-claims-irans-supreme-leader-mojtaba-khamenei-killed-in-strikes?traffic_source=rss",
+"medio": "Al Jazeera (inglés)",
+"ambito": "internacional",
+"seccion": "Geopolítica",
+"fecha": "2027-01-02T18:55+01:00",
+"urgente": false
+},
+{
+"id": "a268b769a161f2bd",
+"titulo": "What the new Congress means for Donald Trump",
+"texto": "Al Jazeera’s Ahmed Ghoneim explains how the new US Congress could reshape Donald Trump’s final two years in office.",
+"url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/what-the-new-congress-means-for-donald-trump?traffic_source=rss",
+"medio": "Al Jazeera (inglés)",
+"ambito": "internacional",
+"seccion": "Geopolítica",
+"fecha": "2027-01-02T18:49+01:00",
 "urgente": false
 },
 {
@@ -187,6 +275,17 @@
 "urgente": false
 },
 {
+"id": "c89883b79aa71250",
+"titulo": "Diputación de Cuenca y Globalcaja firman un crédito de 25 millones - CLM24",
+"texto": "",
+"url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNR05ibzhNSU1iNDdadExFQVlXQjBaX3JCaWp1MG4xblJibHpnT20zX0dDZGIzYjUzZlhzNzFCSnh3TDRta2pCZmVvWjFhNThsN2RwUDBmTXFuRVNLeXRNWVZzVnlqOXpuNGJnRHh2cHJJVVUyZ2VfYndFY09vR05HeGlUeVVoekdaaUtJcjRWWDdYV1hYeXc4dEhoMm96b0hiX3NhTDdlNVh6SFJzWXZKenJBN1lLLVJnNGxDeNIBwgFBVV95cUxPVElwcVNnN3NQQ2RBWFhUYWlPV1BPUG8taDJUNTAyd0M5V2Q5Z05xQjAzZDBWa0M3X3NWand5ZGhBWXkzZ0tFVmlZN3ZMeEhYa2gyV2xzMU9qWmJzZ05NSURUNGJuOVFES2VKY2FFOVRvVGhUTWlUdlI2TEFSYWM5bXZjWFI0V0x2eVF1bEtmRDNuTEJwOTE2U1UxVWYwWWdQbTdpT2NtenRValFuUjROVk00bUhrRjBLLXI1Ym1ZUEpjQQ?oc=5",
+"medio": "CLM24",
+"ambito": "nacional",
+"seccion": "Diputaciones y organismos",
+"fecha": "2027-01-02T18:13+01:00",
+"urgente": false
+},
+{
 "id": "55e9bf36dcd69beb",
 "titulo": "Mojtaba Jamenei, el líder 'fantasma' de Irán que vuelve a ser objetivo de Estados Unidos e Israel",
 "texto": "En los bombardeos de Estados Unidos e Israel que desataron la guerra el 28 de febrero de 2026, Mojtaba Jamenei fue uno de las pocos sobrevivientes entre los altos funcionarios de Irán alcanzados en ese ataque, que mató a su padre y entonces líder supremo Alí Jamenei. Días después, asumió como nuevo líder supremo, pero no ha sido visto en público en estos diez meses, y su estado y paradero vuelven a estar en cuestión tras la nueva ofensiva conjunta de este sábado.",
@@ -250,6 +349,17 @@
 "ambito": "nacional",
 "seccion": "Ayuntamientos",
 "fecha": "2027-01-02T17:57+01:00",
+"urgente": false
+},
+{
+"id": "f3c82435ad9dee18",
+"titulo": "Los ayuntamientos de Córdoba, Jaén y Sevilla y la Diputación de Córdoba arrancan 2027 sin presupuestos - Cordoba Hoy",
+"texto": "",
+"url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNaWJVbkJibC1ETWVhOTh2MEsxZ1Y3YkVXWm1heUZMdERLbjl5V2VwMGJhd1VOMnpobEY2N1VfbzFPZUNyUkh6enFqYVVjWGN3WVRLUVBoZV9RUjB3ZG5MVnlEUldJd0tWdGtsQi1JWmpkb1djNkY3cVJxYm1IUm9GOXo0ZjdWWGNOdXNNVzFLN29yWEZaOEdjNlhEYlpCdzV2QnZVeVFuYmlHeF83Z09ERXF0YTYxZXpnZjVSSVd1c0hmZHRDU1A4ZDVJeW81Z2poOVhObkd3VTVid9IB3wFBVV95cUxPLVdQeFFMRkIyZVk0RzBCLWpUZGI1MnFFLU1OSDQzMkZoeVBJakg5dFJoSV9fdGlNY2RQZE5Qb2tBYWxhemc5cmRKWHUxSWN6bG85Vk44TFlZaTJ4SmVSdlNIT2tONWl1TmtNQWlCdTd3bUtMSWxYekFPZGVVNW5mSVRVUjBraEtXZ3dQbXlIdkxCQ29JTi1VV0NWYS1PNVR5VnJac25HZnlCeVNSSEYzMVNtZU13bGZyZ3VBT2dFaFM5VndXUlFUM0lxLV9zVU1kUVZ2a1dObk5mNEd1T0xn?oc=5",
+"medio": "Cordoba Hoy",
+"ambito": "nacional",
+"seccion": "Ayuntamientos",
+"fecha": "2027-01-02T17:54+01:00",
 "urgente": false
 },
 {
@@ -371,6 +481,17 @@
 "ambito": "internacional",
 "seccion": "Mundo",
 "fecha": "2027-01-02T17:26+01:00",
+"urgente": false
+},
+{
+"id": "3b5898321cdbaba0",
+"titulo": "Martos recibe la visita de varios ejemplares de cabra montés en pleno casco urbano - Jaén Hoy",
+"texto": "",
+"url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObXJYYWRnZDlva3psM3R2QnIzRTI4Q1Q2TFU4eExJTml6N19lTUd1cFQxVjV0azhaQWE5RXBMcHJPSXhQUEJlVFRWajJ1T2VoeWVGUU4zWUNaeUVHb1k0c0dDdTFJZWVna0pqWUxmU0RiNk1DWjQtYVlMLWZwQUVmUnZHa2RnMk1CVkxvcVN0b0FkM0XSAZgBQVVfeXFMTVBIYTRkUl96QjZyam1JVEZVdFc0Vkl2b0RtZXpwWUt0aXFqSUh2dnRCTVVRbUJ6TXFDeGpsaHlKMTBCTHYwRF9MWHdGTTRsaFlwR0lfbFZrU2F2b0FmSUw3OXM3Ynp5UVdLaDBMUEF3TTVTZXc5TnVSbGFDM2J6RTlheC1VUmFTeGk5ODdLZk53UkZTRHNtWHo?oc=5",
+"medio": "Jaén Hoy",
+"ambito": "nacional",
+"seccion": "Ayuntamientos",
+"fecha": "2027-01-02T17:23+01:00",
 "urgente": false
 },
 {
@@ -2780,6 +2901,17 @@
 "ambito": "nacional",
 "seccion": "Diputaciones y organismos",
 "fecha": "2027-01-02T09:07+01:00",
+"urgente": false
+},
+{
+"id": "0859e535d52f5fc0",
+"titulo": "Los alcaldes más veteranos del Bierzo - El Bierzo Digital",
+"texto": "",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE53amwyVU5Bc2xDQ1NZS0pOMXR4b1ZqZXJmZUZkeGNJTFpaZUE4OVZuem94Q1JRNWNPYVh5UTJxVUhfLV9teG5memhES3BSMFhRUkJydW8zdWN0em44OVBDbXAwUVNRUFp6bnJRVWt2bVRZTS11Q0ZDN1hB?oc=5",
+"medio": "El Bierzo Digital",
+"ambito": "nacional",
+"seccion": "Ayuntamientos",
+"fecha": "2027-01-02T09:05+01:00",
 "urgente": false
 },
 {
