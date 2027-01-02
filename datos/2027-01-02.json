@@ -1,5 +1,71 @@
 [
 {
+"id": "f07413eac52cfd33",
+"titulo": "Iraq and Lebanon: Is Iran’s regional influence at a turning point?",
+"texto": "As Baghdad and Beirut try to bring weapons under state control, how much can Tehran still ask of its armed allies?",
+"url": "https://www.aljazeera.com/news/2027/1/2/iraq-and-lebanon-is-irans-regional-influence-at-a-turning-point?traffic_source=rss",
+"medio": "Al Jazeera (inglés)",
+"ambito": "internacional",
+"seccion": "Geopolítica",
+"fecha": "2027-01-02T09:09+01:00",
+"urgente": false
+},
+{
+"id": "eabfe628005f355d",
+"titulo": "Who was Saeed Jalili, top Iranian official confirmed dead in strikes?",
+"texto": "Jalili was considered one of the most rigid representatives of conservative politics in Iran.",
+"url": "https://www.aljazeera.com/news/2027/1/2/who-was-saeed-jalili-top-iranian-official-confirmed-dead-in-strikes?traffic_source=rss",
+"medio": "Al Jazeera (inglés)",
+"ambito": "internacional",
+"seccion": "Geopolítica",
+"fecha": "2027-01-02T09:01+01:00",
+"urgente": false
+},
+{
+"id": "da6b8817292eb6ce",
+"titulo": "Rich countries holding up global treaty to tax oil and gas profits, Greenpeace says",
+"texto": "UN framework aims to generate billions of dollars a year for poor and vulnerable communities hit by the climate crisis A global tax treaty that could force fossil fuel companies to pay for their damage to the climate is being held up by rows over existing tax arrangements among leading countries, the Guardian has learned. If talks are successful, the new UN Framework Convention on International Tax Cooperation could generate billions of dollars a year in climate finance for poor and vulnerable communities stricken by the impacts of extreme weather out of the profits of the oil and gas…",
+"url": "https://www.theguardian.com/global-development/2027/jan/02/rich-countries-holding-up-global-treaty-to-tax-oil-and-gas-profits-greenpeace-says",
+"medio": "The Guardian (inglés)",
+"ambito": "internacional",
+"seccion": "Mundo",
+"fecha": "2027-01-02T09:00+01:00",
+"urgente": false
+},
+{
+"id": "ce0167133249aa55",
+"titulo": "Children among the dead as US-Israeli strikes hit Iranian homes",
+"texto": "At least three children have been killed in US-Israeli strikes on Iran, including a 1-year-old boy in Bandar Abbas.",
+"url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/children-among-the-dead-as-us-israeli-strikes-hit-iranian-homes?traffic_source=rss",
+"medio": "Al Jazeera (inglés)",
+"ambito": "internacional",
+"seccion": "Geopolítica",
+"fecha": "2027-01-02T08:57+01:00",
+"urgente": false
+},
+{
+"id": "f96cba1b85d02c0e",
+"titulo": "US-Israeli ‘brutal aggression’ won’t force Iran into surrender: Pezeshkian",
+"texto": "President Masoud Pezeshkian condemns renewed US-Israeli attacks across Iran as he vows a 'crushing' response.",
+"url": "https://www.aljazeera.com/news/2027/1/2/us-israeli-brutal-aggression-wont-force-iran-into-surrender-pezeshkian?traffic_source=rss",
+"medio": "Al Jazeera (inglés)",
+"ambito": "internacional",
+"seccion": "Geopolítica",
+"fecha": "2027-01-02T08:40+01:00",
+"urgente": false
+},
+{
+"id": "f8820decb6ae02ec",
+"titulo": "Irán prohíbe a buques petroleros atracar en el Golfo Pérsico y en el de Omán",
+"texto": "La Guardia Revolucionaria iraní advierte de posibles represalias para los navíos que vulneren la orden",
+"url": "https://www.lavanguardia.com/internacional/20270102/11720840/iran-prohibe-buques-petroleros-atracar-golfo-persico-oman.html",
+"medio": "La Vanguardia",
+"ambito": "internacional",
+"seccion": "Mundo",
+"fecha": "2027-01-02T08:31+01:00",
+"urgente": false
+},
+{
 "id": "2ddba383f4448eed",
 "titulo": "What we know about US and Israel's latest strikes on Iran",
 "texto": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
@@ -48,6 +114,17 @@
 "titulo": "Condemn loudly, act never: Why the US gets away with striking Cuba",
 "texto": "China and Russia's reluctance to challenge Washington is giving Trump a free hand in Latin America.",
 "url": "https://www.aljazeera.com/opinions/2027/1/2/condemn-loudly-act-never-why-the-us-gets-away-with-striking-cuba?traffic_source=rss",
+"medio": "Al Jazeera (inglés)",
+"ambito": "internacional",
+"seccion": "Geopolítica",
+"fecha": "2027-01-02T08:00+01:00",
+"urgente": false
+},
+{
+"id": "4a78d1d770fbc859",
+"titulo": "Who is Mojtaba Khamenei, Iran’s supreme leader amid US-Israeli war?",
+"texto": "Mojtaba Khamenei succeeded his father, Ayatollah Ali Khamenei, who was assassinated in joint US-Israeli attacks.",
+"url": "https://www.aljazeera.com/features/2027/1/2/who-is-mojtaba-khamenei-a-contender-for-irans-leadership-amid-war?traffic_source=rss",
 "medio": "Al Jazeera (inglés)",
 "ambito": "internacional",
 "seccion": "Geopolítica",
@@ -330,6 +407,17 @@
 "urgente": false
 },
 {
+"id": "68dbe39650cdbfe5",
+"titulo": "Un Trump desatado reaviva el conflicto de Irán en vísperas de perder poder político en Washington",
+"texto": "El presidente estadounidense desafía al nuevo Congreso entrante, de mayoría demócrata, y lanza ataques contra Cuba y Teherán",
+"url": "https://elpais.com/us/2027-01-02/un-trump-desatado-reaviva-el-conflicto-de-iran-en-visperas-de-perder-poder-politico-en-washington.html",
+"medio": "El País",
+"ambito": "internacional",
+"seccion": "Mundo",
+"fecha": "2027-01-02T06:09+01:00",
+"urgente": false
+},
+{
 "id": "23915c4b66d2f786",
 "titulo": "EEUU e Israel lanzan intenso ataque contra Irán, que toma represalias",
 "texto": "Minuto a minuto, toda la información sobre el bombardeo a gran escala de Estados Unidos e Israel y la respuesta de Irán.",
@@ -550,6 +638,17 @@
 "urgente": false
 },
 {
+"id": "e4e0c642f485f91b",
+"titulo": "Taiwán teme un efecto dominó tras los ataques de Trump a Cuba e Irán",
+"texto": "Las alertas han saltado en la isla que Pekín considera parte de su territorio después de que el presidente de Estados Unidos llamara a Taiwán “China”",
+"url": "https://elpais.com/us/2027-01-02/taiwan-teme-un-efecto-domino-tras-el-ataque-de-trump-a-cuba.html",
+"medio": "El País",
+"ambito": "internacional",
+"seccion": "Mundo",
+"fecha": "2027-01-02T05:30+01:00",
+"urgente": false
+},
+{
 "id": "78e629a524edecb1",
 "titulo": "¿Quién respalda el programa de drones de Cuba, por el que EE. UU. atacó a la isla?",
 "texto": "Mientras los órganos de inteligencia estadounidenses aseguran que China sostiene el sistema de fabricación de drones de Cuba, los servicios de inteligencia israelíes afirman que Irán es el proveedor de los vehículos no tripulados a la isla, a los que atribuyen capacidades para atentar contra una residencia del presidente Donald Trump, según explicó el republicano.",
@@ -558,6 +657,17 @@
 "ambito": "internacional",
 "seccion": "Geopolítica",
 "fecha": "2027-01-02T05:22+01:00",
+"urgente": false
+},
+{
+"id": "ceca248c659674e0",
+"titulo": "Estados Unidos lanza la “madre de todas las bombas” sobre Irán",
+"texto": "El artefacto explosivo mide como un autobús urbano, pesa 9,8 toneladas y no puede arrojarse desde un bombardero corriente",
+"url": "https://elpais.com/us/2027-01-02/estados-unidos-lanza-la-madre-de-todas-las-bombas-sobre-iran.html",
+"medio": "El País",
+"ambito": "internacional",
+"seccion": "Mundo",
+"fecha": "2027-01-02T05:15+01:00",
 "urgente": false
 },
 {
@@ -580,6 +690,17 @@
 "ambito": "nacional",
 "seccion": "Diputaciones y organismos",
 "fecha": "2027-01-02T05:00+01:00",
+"urgente": false
+},
+{
+"id": "e63db793e02a5908",
+"titulo": "El líder supremo iraní, Mojtaba Jameneí, era el objetivo del nuevo ataque de EE UU contra Irán",
+"texto": "Según Trump, hay un “50% de posibilidades, quizás un 70%” de que haya muerto. Por ahora se ha confirmado el fallecimiento de Sayed Jalili, representante del ala más dura de la República Islámica",
+"url": "https://elpais.com/internacional/2027-01-02/el-lider-supremo-irani-mojtaba-jamenei-era-el-objetivo-del-nuevo-ataque-de-ee-uu-contra-iran.html",
+"medio": "El País",
+"ambito": "internacional",
+"seccion": "Mundo",
+"fecha": "2027-01-02T04:58+01:00",
 "urgente": false
 },
 {
@@ -671,6 +792,17 @@
 "urgente": false
 },
 {
+"id": "9928712bf7a20c50",
+"titulo": "Estados Unidos e Israel lanzan una nueva ola de ataques contra Irán",
+"texto": "Trump apunta sus bombardeos al líder supremo iraní, Mojtaba Jameiní y a otros altos cargos. Teherán responde disparando misiles contra Israel, que cierra su espacio aéreo",
+"url": "https://elpais.com/internacional/2027-01-01/se-registran-explosiones-en-teheran-y-en-la-ciudad-irani-de-mashad.html",
+"medio": "El País",
+"ambito": "internacional",
+"seccion": "Mundo",
+"fecha": "2027-01-02T03:41+01:00",
+"urgente": false
+},
+{
 "id": "3c9a9f820c7cbc68",
 "titulo": "Principal reto de la Secretaría del Ayuntamiento en 2027 será el año electoral - Super Channel 12",
 "texto": "",
@@ -689,6 +821,17 @@
 "medio": "boletinbien.com",
 "ambito": "nacional",
 "seccion": "Diputaciones y organismos",
+"fecha": "2027-01-02T03:35+01:00",
+"urgente": false
+},
+{
+"id": "332eaa20ee279f29",
+"titulo": "Trump justifica el ataque y acusa a Irán de desarrollar armas químicas",
+"texto": "En una extensa publicación en la red social Truth, el presidente alega sin mostrar pruebas que Teherán tenía un plan de magnicidio",
+"url": "https://elpais.com/us/2027-01-02/trump-justifica-el-ataque-y-acusa-a-iran-de-desarrollar-armas-quimicas.html",
+"medio": "El País",
+"ambito": "internacional",
+"seccion": "Mundo",
 "fecha": "2027-01-02T03:35+01:00",
 "urgente": false
 },
@@ -800,6 +943,17 @@
 "ambito": "internacional",
 "seccion": "Geopolítica",
 "fecha": "2027-01-02T02:44+01:00",
+"urgente": false
+},
+{
+"id": "47b943b54a5cdbf3",
+"titulo": "Los demócratas plantean abrir un juicio político a Trump tras el nuevo ataque a Irán",
+"texto": "El congresista Ro Khanna anuncia que presentará una moción el domingo, cuando se inicie el nuevo congreso",
+"url": "https://elpais.com/internacional/2027-01-02/los-democratas-planean-abrir-un-juicio-politico-a-trump-tras-el-nuevo-ataque-a-iran.html",
+"medio": "El País",
+"ambito": "internacional",
+"seccion": "Mundo",
+"fecha": "2027-01-02T02:31+01:00",
 "urgente": false
 },
 {
